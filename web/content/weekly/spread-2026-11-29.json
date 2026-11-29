@@ -1,0 +1,68 @@
+{
+  "slug": "spread-2026-11-29",
+  "title": "5 Thai Condos Yielding 7+ pp Over the Mortgage Rate",
+  "description": "Bank of Thailand MRR sits at 7.1%. These five condos post gross yields of 14%+, leaving a 7–8 pp spread before costs.",
+  "published_at": "2026-11-29",
+  "topic": "spread",
+  "lead": "With the benchmark MRR at 7.1%, a condo needs a gross yield above 9% just to clear financing on paper. The five buildings below start at 14.23% gross — a spread of 7.13 pp or more — across Bangkok, Chiang Mai, and Pattaya. That margin absorbs vacancy and management fees and still leaves room.",
+  "sections": [
+    {
+      "heading": "The Top Two: Sub-฿1.2M Entry, Near-15% Yields",
+      "body": "[Anna Condominium Ladprao 130](/condo/anna-condominium-ladprao-130-bangkok) in Bang Kapi leads the screen at 14.95% gross on an average sale price of ฿1,129,922 and average rent of ฿14,076/month — the cheapest entry point in this cohort. [The Private Condo](/condo/the-private-condo-chiang-mai) in San Sai, Chiang Mai sits a tick lower at 14.62% with nearly identical economics: ฿1,158,312 average sale price, ฿14,110/month average rent.\n\nBoth carry spreads above 7.5 pp over MRR. At those price points, an all-cash buyer sidesteps rate risk entirely; a leveraged buyer still has meaningful buffer."
+    },
+    {
+      "heading": "Mid-Ticket Options: Bangkok CBD-Adjacent and Pattaya",
+      "body": "[Garden Court](/condo/garden-court-bangkok) in Rat Burana and [Sathorn Bridge Tower](/condo/sathorn-bridge-tower-bangkok) in Khlong San both register 14.24% gross — a 7.14 pp spread — at very different price tiers: ฿1,762,628 versus ฿3,832,854. Sathorn Bridge Tower's ฿45,475/month average rent reflects a deeper tenant pool in a central Bangkok address, which matters for vacancy risk.\n\n[Pattaya Hill Resort](/condo/pattaya-hill-resort-chon-buri) closes the list at 14.23% gross on a ฿2,445,000 average price and ฿29,000/month average rent. Pattaya's short-let market adds income upside but also management complexity — model conservatively on occupancy before treating the gross figure as net-achievable."
+    }
+  ],
+  "fact_bullets": [
+    {
+      "label": "Anna Condominium Ladprao 130 — gross yield",
+      "value": "14.95%",
+      "condo_id": "636b42fe-566e-4e6d-82ad-30450837515d",
+      "metric": "gross_yield_pct",
+      "expected": 14.95,
+      "slug": "anna-condominium-ladprao-130-bangkok"
+    },
+    {
+      "label": "Anna Condominium Ladprao 130 — spread over MRR",
+      "value": "7.85 pp",
+      "condo_id": "636b42fe-566e-4e6d-82ad-30450837515d",
+      "metric": "spread_pp",
+      "expected": 7.85,
+      "slug": "anna-condominium-ladprao-130-bangkok"
+    },
+    {
+      "label": "The Private Condo — gross yield",
+      "value": "14.62%",
+      "condo_id": "2a89868f-ee32-4a6a-bf25-96e454693e53",
+      "metric": "gross_yield_pct",
+      "expected": 14.62,
+      "slug": "the-private-condo-chiang-mai"
+    },
+    {
+      "label": "Sathorn Bridge Tower — avg monthly rent",
+      "value": "฿45,475",
+      "condo_id": "c7a2c7a5-aa89-4fce-ac1c-32ba5bdfdb8b",
+      "metric": "avg_monthly_rent",
+      "expected": 45475,
+      "slug": "sathorn-bridge-tower-bangkok"
+    },
+    {
+      "label": "Garden Court — avg sale price",
+      "value": "฿1,762,628",
+      "condo_id": "abd578b5-8aca-4c13-aa49-bb4e10d00287",
+      "metric": "avg_sale_price",
+      "expected": 1762628,
+      "slug": "garden-court-bangkok"
+    },
+    {
+      "label": "Pattaya Hill Resort — avg monthly rent",
+      "value": "฿29,000",
+      "condo_id": "3770c713-ad9e-4d60-8371-c99d1be2ad29",
+      "metric": "avg_monthly_rent",
+      "expected": 29000,
+      "slug": "pattaya-hill-resort-chon-buri"
+    }
+  ]
+}
