@@ -59,7 +59,9 @@
    "mueang-phuket",
    "thalang"
   ],
-  "samui": [],
+  "samui": [
+   "ko-samui"
+  ],
   "samut-prakan": [
    "bang-phli",
    "mueang-samut-prakan"
