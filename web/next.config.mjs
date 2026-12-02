@@ -6,6 +6,10 @@ import { CONDO_SLUG_REDIRECTS } from "./lib/condoSlugRedirects.mjs";
 // assetPrefix moves them under /cfs, which a separate Worker serves. A fixed
 // build id keeps chunk URLs stable across the batched builds of one export.
 const CONDO_STATIC_BUILD = process.env.CONDO_STATIC_BUILD === "1";
+// The hub export (scripts/hub_static/, lib/buildMode.ts) is the same idea for
+// every page that is not a condo, and shares the /cfs asset prefix.
+const HUB_STATIC_BUILD = process.env.HUB_STATIC_BUILD === "1";
+const STATIC_EXPORT_BUILD = CONDO_STATIC_BUILD || HUB_STATIC_BUILD;
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -15,10 +19,12 @@ const nextConfig = {
   // at the 60s default while succeeding locally; the work is real, not a
   // hang. Vercel allows 45 minutes for the build as a whole.
   staticPageGenerationTimeout: 180,
-  ...(CONDO_STATIC_BUILD
+  ...(STATIC_EXPORT_BUILD
     ? {
-        assetPrefix: "/cfs",
-        generateBuildId: async () => process.env.CONDO_STATIC_BUILD_ID || "condo-static",
+        assetPrefix: HUB_STATIC_BUILD ? "/cfh" : "/cfs",
+        generateBuildId: async () =>
+          (HUB_STATIC_BUILD ? process.env.HUB_STATIC_BUILD_ID : process.env.CONDO_STATIC_BUILD_ID) ||
+          (HUB_STATIC_BUILD ? "hub-static" : "condo-static"),
       }
     : {}),
   // Plain <img> against hipcdn — disabling the built-in optimizer keeps
@@ -85,7 +91,7 @@ const nextConfig = {
     },
     // Export build only: a transient Supabase error should retry the page,
     // not fail a shard of thousands.
-    ...(CONDO_STATIC_BUILD ? { staticGenerationRetryCount: 3 } : {}),
+    ...(STATIC_EXPORT_BUILD ? { staticGenerationRetryCount: 3 } : {}),
   },
 };
 

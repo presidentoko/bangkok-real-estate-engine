@@ -1,0 +1,39 @@
+// Every page of the site that is not /<lang>/condo/*, as static HTML from the
+// hub export (.github/workflows/hub-static.yml), plus the sitemaps,
+// robots.txt, llms.txt, rss.xml and the files from web/public. Condo pages
+// keep their own Workers (cloudflare/condo-static/): Cloudflare picks the most
+// specific route, so /<lang>/condo/* never lands here.
+//
+// Not routed here, on purpose: /api/*, /admin/*, /alerts/* and /_next/* stay
+// on Vercel, which still serves the API routes.
+{
+  "name": "pe-hub",
+  "main": "worker.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "../../dist/hub-static/site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "passionaryestate.com/", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/en", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/en/*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/ko", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/ko/*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/th", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/th/*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/sitemap*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/robots.txt", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/llms.txt", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/rss.xml", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/ads.txt", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/icon.svg", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/founder.jpg", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/bangkok-districts.geojson", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/28c567adce2db7e795b2d6acf80c4fde.txt", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/AgodaPartnerVerification.html", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/naver5b710131ba258a32bf1a4b383f4cf63f.html", "zone_name": "passionaryestate.com" }
+  ]
+}

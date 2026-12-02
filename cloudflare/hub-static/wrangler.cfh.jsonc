@@ -1,0 +1,15 @@
+// /cfh/*: the JS/CSS the exported hub pages load (assetPrefix /cfh under
+// HUB_STATIC_BUILD). Assets only. Old builds' files are kept, because a page
+// the edge cached before a deploy still points at them.
+{
+  "name": "pe-hub-cfh",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "../../dist/hub-static/cfh",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "passionaryestate.com/cfh/*", "zone_name": "passionaryestate.com" }
+  ]
+}

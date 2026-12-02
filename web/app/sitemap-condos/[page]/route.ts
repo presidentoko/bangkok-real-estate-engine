@@ -14,7 +14,7 @@ import {
   xmlResponse,
   isoDate,
 } from "@/lib/sitemap-helpers";
-import { CONDO_STATIC_BUILD } from "@/lib/buildMode";
+import { CONDO_STATIC_BUILD, HUB_STATIC_BUILD } from "@/lib/buildMode";
 
 // The page number is a path segment, not `?page=`, and that is the whole
 // point of this route existing.
@@ -42,8 +42,19 @@ export const maxDuration = 60;
 // middleware at all — and a path without one does. The first version of this
 // route used /sitemap-condos/0, which the i18n redirect promptly 307'd to
 // /en/sitemap-condos/0 and broke the sitemap. parseInt("0.xml", 10) is 0.
-export function generateStaticParams() {
+export async function generateStaticParams() {
   if (CONDO_STATIC_BUILD) return [];
+  // The hub export has no server to fill a page in on demand, so it
+  // prerenders every page the index will list.
+  if (HUB_STATIC_BUILD) {
+    const { count, error } = await getServerSupabase()
+      .from("condos_published")
+      .select("id", { count: "exact", head: true })
+      .not("slug", "is", null)
+      .or(INDEXABILITY_OR_FILTER);
+    if (error || count == null) throw new Error(`sitemap-condos export: count failed (${error?.message ?? "null"})`);
+    return Array.from({ length: Math.max(1, Math.ceil(count / CONDOS_PER_PAGE)) }, (_, p) => ({ page: `${p}.xml` }));
+  }
   // Only the page that exists. 1.xml and 2.xml were listed here from when
   // ~6,400 buildings passed the gate; since 2026-10-25 about 2,100 do, so
   // those two prerendered as empty files. dynamicParams still serves a

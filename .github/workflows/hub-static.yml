@@ -1,0 +1,114 @@
+name: Hub pages -> Cloudflare (static export)
+
+# Every page that is not /<lang>/condo/* -- home, districts, cities, stations,
+# yields, guides, the sitemaps, robots.txt, llms.txt, rss.xml -- as static HTML
+# on Cloudflare Workers, next to the condo export (condo-static.yml). Added
+# 2026-12-02: Vercel Hobby disabled the deployment (402 DEPLOYMENT_DISABLED)
+# for the second time, and these pages were most of what it was serving.
+# Requests to Workers static assets are free and unlimited.
+#
+# One job: ~1,700 pages build in minutes, unlike the 46,000 condo pages, so
+# there is no plan/shard/store for the pages themselves. Each run rebuilds all
+# of them and replaces the Worker's asset set; a failed or short build deploys
+# nothing and the previous pages keep serving. Only the JS/CSS under /cfh
+# accumulate across runs (a page the edge cached before a deploy still points
+# at the previous build's chunks), kept in the release `hub-static-store`.
+#
+# The API routes, /admin and /alerts stay on Vercel.
+
+on:
+  schedule:
+    # Sunday 11:00 UTC: after the weekly refresh (starts Saturday 19:17 UTC,
+    # up to 12h) and before the condo export at 13:00.
+    - cron: "0 11 * * 0"
+  workflow_dispatch:
+
+concurrency:
+  group: hub-static
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  STORE_TAG: hub-static-store
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install
+        working-directory: web
+        run: npm ci
+
+      - name: Export build
+        working-directory: web
+        env:
+          HUB_STATIC_BUILD: "1"
+          HUB_STATIC_BUILD_ID: ${{ github.sha }}
+          NEXT_PUBLIC_SITE_URL: https://passionaryestate.com
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: node --max-old-space-size=6144 node_modules/next/dist/bin/next build
+
+      - name: Collect
+        run: node scripts/hub_static/collect.mjs web/.next web/public dist/hub-static
+
+      - name: Restore the chunk store
+        run: |
+          mkdir -p store
+          if gh release view "$STORE_TAG" >/dev/null 2>&1; then
+            gh release download "$STORE_TAG" -p 'cfh.tar.zst' -D store || true
+          fi
+          if [ -f store/cfh.tar.zst ]; then
+            tar -I 'zstd -d --long=27' -xf store/cfh.tar.zst -C dist/hub-static
+          fi
+
+      - name: Check the export is whole
+        run: |
+          pages=$(find dist/hub-static/site -name '*.html' | wc -l)
+          sm=$(find dist/hub-static/site -name 'sitemap*' | wc -l)
+          echo "pages=$pages sitemaps=$sm"
+          # ~1,650 pages today. Far fewer means the build lost a family of
+          # pages (a Supabase outage mid-build); deploying would unpublish them.
+          if [ "$pages" -lt 1000 ] || [ "$sm" -lt 3 ]; then
+            echo "::error::export is short ($pages pages, $sm sitemaps). Not deploying."
+            exit 1
+          fi
+          fail=0
+          for d in site cfh; do
+            n=$(find "dist/hub-static/$d" -type f | wc -l)
+            echo "$d: $n files"
+            [ "$n" -gt 19500 ] && { echo "::error::$d has $n assets; Workers Free allows 20,000."; fail=1; }
+          done
+          exit $fail
+
+      - name: Deploy Workers
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          # JS/CSS first, so no page goes live before the files it loads.
+          for w in cfh hub; do
+            npx --yes wrangler@4 deploy -c "cloudflare/hub-static/wrangler.$w.jsonc"
+          done
+
+      - name: Save the chunk store
+        run: |
+          tar -I 'zstd -T0 -10 --long=27' -cf store/cfh.tar.zst -C dist/hub-static cfh
+          ls -la store
+          gh release view "$STORE_TAG" >/dev/null 2>&1 || \
+            gh release create "$STORE_TAG" --title "Hub static store" \
+              --notes "Working storage for .github/workflows/hub-static.yml. Not a release." --prerelease
+          gh release upload "$STORE_TAG" store/cfh.tar.zst --clobber
