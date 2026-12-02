@@ -8,7 +8,7 @@
 // on Vercel, which still serves the API routes.
 // A pattern with no trailing * does not match a URL that carries a query
 // string ("/en" matched, "/en?x=1" went to Vercel), so every pattern but the
-// bare "/" ends in *.
+// bare "/" ends in * (Cloudflare rejects "/?*", so "/?utm=x" still reaches Vercel).
 {
   "name": "pe-hub",
   "main": "worker.js",
@@ -21,7 +21,6 @@
   },
   "routes": [
     { "pattern": "passionaryestate.com/", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/?*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/en*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/ko*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/th*", "zone_name": "passionaryestate.com" },
