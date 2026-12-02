@@ -6,6 +6,9 @@
 //
 // Not routed here, on purpose: /api/*, /admin/*, /alerts/* and /_next/* stay
 // on Vercel, which still serves the API routes.
+// A pattern with no trailing * does not match a URL that carries a query
+// string ("/en" matched, "/en?x=1" went to Vercel), so every pattern but the
+// bare "/" ends in *.
 {
   "name": "pe-hub",
   "main": "worker.js",
@@ -18,22 +21,20 @@
   },
   "routes": [
     { "pattern": "passionaryestate.com/", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/en", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/en/*", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/ko", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/ko/*", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/th", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/th/*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/?*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/en*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/ko*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/th*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/sitemap*", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/robots.txt", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/llms.txt", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/rss.xml", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/ads.txt", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/icon.svg", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/founder.jpg", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/bangkok-districts.geojson", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/28c567adce2db7e795b2d6acf80c4fde.txt", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/AgodaPartnerVerification.html", "zone_name": "passionaryestate.com" },
-    { "pattern": "passionaryestate.com/naver5b710131ba258a32bf1a4b383f4cf63f.html", "zone_name": "passionaryestate.com" }
+    { "pattern": "passionaryestate.com/robots.txt*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/llms.txt*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/rss.xml*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/ads.txt*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/icon.svg*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/founder.jpg*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/bangkok-districts.geojson*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/28c567adce2db7e795b2d6acf80c4fde.txt*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/AgodaPartnerVerification.html*", "zone_name": "passionaryestate.com" },
+    { "pattern": "passionaryestate.com/naver5b710131ba258a32bf1a4b383f4cf63f.html*", "zone_name": "passionaryestate.com" }
   ]
 }
