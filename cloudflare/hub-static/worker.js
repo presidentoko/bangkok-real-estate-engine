@@ -47,6 +47,11 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    if (url.hostname === "www.passionaryestate.com") {
+      url.hostname = "passionaryestate.com";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (path === "/") {
       const lang = pickLang(request);
       const res = Response.redirect(`${url.origin}/${lang}${url.search}`, 307);

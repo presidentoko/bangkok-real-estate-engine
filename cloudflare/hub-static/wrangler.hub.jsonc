@@ -20,6 +20,11 @@
     "not_found_handling": "none"
   },
   "routes": [
+    // Catch-all: the www host and "/?utm=x" (which no exact pattern matches).
+    // Anything not held by the export falls through to the origin. More
+    // specific routes (condo Workers, cfh) still win.
+    { "pattern": "passionaryestate.com/*", "zone_name": "passionaryestate.com" },
+    { "pattern": "www.passionaryestate.com/*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/en*", "zone_name": "passionaryestate.com" },
     { "pattern": "passionaryestate.com/ko*", "zone_name": "passionaryestate.com" },
