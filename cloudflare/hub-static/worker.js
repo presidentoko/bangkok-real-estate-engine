@@ -42,6 +42,26 @@ function redirect(url, path, status, search = true) {
 
 const SLUG_REDIRECTS = new Map(CONDO_SLUG_REDIRECTS.map((r) => [r.from, r.to]));
 
+// Vercel Hobby has disabled the origin deployment (402 DEPLOYMENT_DISABLED).
+// Passing that 402 on made every unknown URL a "4xx" for Google instead of a
+// plain 404, and Search Console flagged them. When the origin answers 402 (or
+// cannot be reached), answer a real 404 with noindex. If the origin comes
+// back, its own responses (a freshly rendered page, its 404) pass through.
+async function fromOrigin(request) {
+  try {
+    const res = await fetch(request);
+    if (res.status !== 402) return res;
+  } catch {}
+  return new Response("Not found.", {
+    status: 404,
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=600",
+      "X-Robots-Tag": "noindex",
+    },
+  });
+}
+
 export default {
   async fetch(request) {
     const url = new URL(request.url);
@@ -109,6 +129,6 @@ export default {
     if (m && SLUG_REDIRECTS.has(m[2])) return redirect(request.url, `/${m[1]}/condo/${SLUG_REDIRECTS.get(m[2])}`, 308);
 
     // Anything else: an on-demand page the export does not hold, a typo.
-    return fetch(request);
+    return fromOrigin(request);
   },
 };
