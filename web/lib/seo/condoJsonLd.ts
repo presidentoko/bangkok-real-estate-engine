@@ -228,17 +228,9 @@ export function buildCondoJsonLd(args: Args): Record<string, unknown> {
           })),
         }
       : {}),
-    ...(condo.google_rating != null &&
-    condo.google_review_count != null &&
-    condo.google_review_count > 0
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: condo.google_rating,
-            reviewCount: condo.google_review_count,
-          },
-        }
-      : {}),
+    // No aggregateRating: Search Console flagged it as an invalid review
+    // snippet (ApartmentComplex is not a supported parent type), and the
+    // numbers are Google Maps ratings, not reviews collected on this site.
     ...(additionalProps.length ? { additionalProperty: additionalProps } : {}),
   };
 }
