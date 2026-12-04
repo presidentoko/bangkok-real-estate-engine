@@ -11,7 +11,13 @@ pages that must be removed because their condo is gone.
 
 --mode changed  condos whose last_seen_at moved inside --days, plus every
                 published condo the store does not have yet (new slugs,
-                or the first run with an empty manifest).
+                or the first run with an empty manifest), plus every page
+                the store holds as noindex whose condo is now above the
+                substance bar (--noindex). Without that last part a condo
+                whose prices arrived after its page was built kept its old
+                `noindex, follow` HTML until it was next seen, while the
+                sitemap -- which judges today's data -- already listed it:
+                5,469 of 15,717 sitemap URLs were noindex on 2026-12-03.
 --mode full     every published condo. For layout/component changes, which
                 touch every page.
 --mode indexable
@@ -34,7 +40,9 @@ pages that must be removed because their condo is gone.
                 a site of only these pages.
 
 The manifest is the store's current page list, one `lang/slug` per line.
-A missing manifest file means an empty store.
+A missing manifest file means an empty store. --noindex is the same format,
+listing the stored pages whose HTML carries robots noindex (written next to
+the manifest when the store is saved); missing means none known.
 
 Writes <out>/params-<i>.json (the CONDO_STATIC_PARAMS format),
 <out>/removed.txt, and <out>/matrix.json (the shard indexes, for the
@@ -97,6 +105,14 @@ def write_plan(out: str, shards: list[list[str]], removed: list[str], stored: in
         fh.write(f"{stored}\n")
 
 
+def read_pages(path: str | None) -> set[str]:
+    """A `lang/slug`-per-line file as a set; a missing file is empty."""
+    if not path or not os.path.exists(path):
+        return set()
+    with open(path, encoding="utf-8") as fh:
+        return {line.strip() for line in fh if line.strip()}
+
+
 def read_ids(path: str) -> list[str]:
     with open(path, encoding="utf-8", newline="") as fh:
         text = fh.read()
@@ -142,6 +158,7 @@ def main() -> int:
     ap.add_argument("--ids-file", help="--mode ids: uuids, one per line, or a CSV with an id column")
     ap.add_argument("--days", type=int, default=8)
     ap.add_argument("--manifest", help="current store page list (lang/slug per line)")
+    ap.add_argument("--noindex", help="stored pages whose HTML is noindex (lang/slug per line)")
     ap.add_argument("--shard-size", type=int, default=6000)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
@@ -149,19 +166,18 @@ def main() -> int:
     if args.mode == "ids":
         return plan_ids(args)
 
-    # `indexable` needs the substance columns; the other modes only need
+    # `indexable` and `changed` need the substance columns (`changed` to
+    # catch stored noindex pages that are now indexable); `full` only needs
     # the slug and the timestamp, and this table is ~15,500 rows wide.
     select = "slug, last_seen_at"
-    if args.mode == "indexable":
+    if args.mode in ("indexable", "changed"):
         select = f"{select}, {SUBSTANCE_SELECT}"
     condos = fetch_all(get_client(), "condos_published", select)
     live = {c["slug"]: c.get("last_seen_at") for c in condos if c.get("slug")}
     substantive = {c["slug"] for c in condos if c.get("slug") and has_substance(c)}
 
-    stored: set[str] = set()
-    if args.manifest and os.path.exists(args.manifest):
-        with open(args.manifest, encoding="utf-8") as fh:
-            stored = {line.strip() for line in fh if line.strip()}
+    stored = read_pages(args.manifest)
+    noindex = read_pages(args.noindex) & stored
 
     wanted = {f"{lang}/{slug}" for slug in live for lang in LANGS}
     removed = sorted(stored - wanted)
@@ -184,12 +200,19 @@ def main() -> int:
             if seen and seen >= cutoff
             for lang in LANGS
         }
-        todo = order_pages(changed | (wanted - stored))
+        # Stored as noindex but indexable today: re-render, or the page
+        # stays noindex while the sitemap submits it.
+        stale_noindex = {
+            p for p in noindex if p.partition("/")[2] in substantive
+        }
+        todo = order_pages(changed | (wanted - stored) | stale_noindex)
 
     shards = [todo[i : i + args.shard_size] for i in range(0, len(todo), args.shard_size)]
     write_plan(args.out, shards, removed, len(stored))
 
     print(f"[plan] mode={args.mode} live condos={len(live)} stored pages={len(stored)}")
+    if args.mode == "changed":
+        print(f"[plan] stored noindex pages={len(noindex)}, now indexable={len(stale_noindex)}")
     if args.mode == "indexable":
         print(f"[plan] above the substance bar: {len(substantive)} of {len(live)} condos")
     print(f"[plan] render {len(todo)} pages in {len(shards)} shard(s); remove {len(removed)}")

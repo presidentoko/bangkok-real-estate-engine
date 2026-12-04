@@ -81,7 +81,9 @@ jobs:
       - run: pip install supabase==2.31.0 python-dotenv==1.0.1 loguru==0.7.3
 
       - name: Fetch the store's page list
-        run: gh release download "$STORE_TAG" -p manifest.txt -D store || echo "no store yet"
+        run: |
+          gh release download "$STORE_TAG" -p manifest.txt -D store || echo "no store yet"
+          gh release download "$STORE_TAG" -p noindex.txt -D store || echo "no noindex list yet"
 
       - id: plan
         name: Plan
@@ -94,6 +96,7 @@ jobs:
             --days "${{ inputs.days || '8' }}" \
             --ids-file "${{ inputs.ids_file }}" \
             --manifest store/manifest.txt \
+            --noindex store/noindex.txt \
             --out plan
           echo "matrix=$(cat plan/matrix.json)" >> "$GITHUB_OUTPUT"
 
@@ -256,6 +259,13 @@ jobs:
              find "$l/$l/condo" -name '*.html' 2>/dev/null | sed -E "s#^$l/$l/condo/(.*)\.html#$l/\1#"
            done) | sort > store/manifest.txt
           echo "manifest: $(wc -l < store/manifest.txt) pages"
+          # Pages saved as noindex, so the next `changed` plan can re-render
+          # the ones whose condo has since crossed the substance bar.
+          (cd dist/condo-static && for l in en ko th; do
+             [ -d "$l/$l/condo" ] && grep -rlE '<meta name="robots" content="noindex' "$l/$l/condo" --include='*.html' \
+               | sed -E "s#^$l/$l/condo/(.*)\.html#$l/\1#"
+           done) | sort > store/noindex.txt || true
+          echo "noindex: $(wc -l < store/noindex.txt) pages"
           for w in en ko th cfs; do
             tar -I 'zstd -T0 -10 --long=27' -cf "store/$w.tar.zst" -C dist/condo-static "$w"
           done
@@ -263,4 +273,4 @@ jobs:
           gh release view "$STORE_TAG" >/dev/null 2>&1 || \
             gh release create "$STORE_TAG" --title "Condo static store" \
               --notes "Working storage for .github/workflows/condo-static.yml. Not a release." --prerelease
-          gh release upload "$STORE_TAG" store/*.tar.zst store/manifest.txt --clobber
+          gh release upload "$STORE_TAG" store/*.tar.zst store/manifest.txt store/noindex.txt --clobber
