@@ -1,0 +1,136 @@
+{
+  "slug": "foreign-quota-2026-12-06",
+  "title": "Five Bangkok Condos Where Every Listed Unit Is Foreign-Eligible",
+  "description": "This week's foreign-quota screen: five Bangkok buildings where 100% of observed listings sit inside the foreign-ownership ceiling.",
+  "published_at": "2026-12-06",
+  "topic": "foreign-quota",
+  "lead": "Foreign buyers face a hard 49% ownership ceiling per Thai condo building — but that ceiling only binds if quota is already consumed. These five Bangkok buildings each show 30 foreign-quota listings available out of 30 observed, meaning the entire visible supply is still eligible for foreign title transfer this week.",
+  "sections": [
+    {
+      "heading": "What 100% Foreign-Quota Availability Actually Signals",
+      "body": "A building at 100% foreign-quota availability is not necessarily undersold — it may simply be a newer project where developer resale stock dominates the listing pool, or one where local buyers have concentrated in the Thai-quota tranche. Either way, the practical implication is the same: a foreign buyer faces no queue, no premium negotiation over quota scarcity, and no title-transfer risk at current inventory levels.\n\nAll five buildings this week are in Bangkok, spread across five distinct districts — Chatuchak, Suan Luang, Bang Na, Ratchathewi, and Din Daeng. That geographic spread matters: Bang Na ([Reach Sukhumvit 107](/condo/reach-sukhumvit-107-bangkok)) and Suan Luang ([Lumpini Park On 19](/condo/lumpini-park-on-19-bangkok)) sit outside the premium-core price corridor, while [SHUSH Ratchathewi](/condo/shush-ratchathewi-bangkok) is steps from the Phaya Thai interchange."
+    },
+    {
+      "heading": "How to Use This Data in Due Diligence",
+      "body": "Foreign-quota percentage is a snapshot metric — it moves as units sell or new listings are added. A building that reads 100% available today can tip to constrained within weeks if a developer pushes a sales campaign. Cross-check this figure against the building's total unit count (not just observed listings) before assuming quota headroom is structural.\n\n[Cybiq Ratchada 32](/condo/cybiq-ratchada-32-bangkok-chatuchak) in Chatuchak and [Life Ratchada - Rama 9](/condo/life-ratchada-rama-9-bangkok) in Din Daeng both benefit from the Ratchada transit corridor. Neither has yield or price data surfaced in this week's feed — confirm asking prices and rental comps independently before drawing income assumptions."
+    }
+  ],
+  "fact_bullets": [
+    {
+      "label": "Cybiq Ratchada 32 — foreign-quota listings available",
+      "value": "30 of 30 observed",
+      "condo_id": "06dbf0c5-3be1-4538-b39c-016ea74fb7c6",
+      "metric": "foreign_quota_listings_available",
+      "expected": 30,
+      "slug": "cybiq-ratchada-32-bangkok-chatuchak"
+    },
+    {
+      "label": "Lumpini Park On 19 — foreign-quota inventory",
+      "value": "100% of observed listings",
+      "condo_id": "081860bf-a619-4061-a757-2e424f938123",
+      "metric": "foreign_quota_inventory_pct",
+      "expected": 100.0,
+      "slug": "lumpini-park-on-19-bangkok"
+    },
+    {
+      "label": "Reach Sukhumvit 107 — foreign-quota listings available",
+      "value": "30 of 30 observed",
+      "condo_id": "159bba24-9035-4ece-8996-f15ab4677755",
+      "metric": "foreign_quota_listings_available",
+      "expected": 30,
+      "slug": "reach-sukhumvit-107-bangkok"
+    },
+    {
+      "label": "SHUSH Ratchathewi — foreign-quota inventory",
+      "value": "100% of observed listings",
+      "condo_id": "26c68400-687d-45bb-96c8-878005bfebb9",
+      "metric": "foreign_quota_inventory_pct",
+      "expected": 100.0,
+      "slug": "shush-ratchathewi-bangkok"
+    },
+    {
+      "label": "Life Ratchada - Rama 9 — foreign-quota listings available",
+      "value": "30 of 30 observed",
+      "condo_id": "2e029fdd-d16f-4518-9321-cdd8db0c4aad",
+      "metric": "foreign_quota_listings_available",
+      "expected": 30,
+      "slug": "life-ratchada-rama-9-bangkok"
+    }
+  ],
+  "i18n": {
+    "ko": {
+      "title": "외국인 쿼터 100% 가능한 방콕 콘도 5곳",
+      "description": "이번 주 외국인 쿼터 스크리닝: 방콕 5개 건물에서 관찰된 매물 전체가 외국인 소유 한도 내에 있습니다.",
+      "lead": "외국인 매수자는 태국 콘도 건물당 49% 소유 한도의 제약을 받지만, 이 한도는 이미 쿼터가 소진된 경우에만 문제가 됩니다. 이번 주 소개하는 방콕의 5개 건물은 각각 관찰된 30개 매물 전체가 외국인 쿼터 내 매물로, 현재 가시적인 공급 물량 전부가 외국인 명의 이전이 가능한 상태입니다.",
+      "sections": [
+        {
+          "heading": "외국인 쿼터 100% 가용이 실제로 의미하는 것",
+          "body": "외국인 쿼터 가용률이 100%인 건물이 반드시 미분양 상태를 뜻하지는 않습니다. 디벨로퍼 재고 매물이 매물 풀을 주도하는 신규 프로젝트이거나, 태국인 쿼터 구역에 내국인 매수자가 집중된 경우일 수 있습니다. 어느 쪽이든 실질적인 의미는 같습니다. 외국인 매수자는 대기 없이, 쿼터 희소성에 따른 프리미엄 협상 없이, 현재 재고 수준에서 명의 이전 리스크 없이 매수할 수 있습니다.\n\n이번 주 5개 건물은 모두 방콕에 위치하며, Chatuchak, Suan Luang, Bang Na, Ratchathewi, Din Daeng 등 5개 지구에 분산되어 있습니다. 이러한 지리적 분포는 중요한 의미를 가집니다. Bang Na의 [Reach Sukhumvit 107](/condo/reach-sukhumvit-107-bangkok)과 Suan Luang의 [Lumpini Park On 19](/condo/lumpini-park-on-19-bangkok)는 프리미엄 핵심 가격대 구역 밖에 위치하는 반면, [SHUSH Ratchathewi](/condo/shush-ratchathewi-bangkok)는 Phaya Thai 환승역에서 도보 거리에 있습니다."
+        },
+        {
+          "heading": "실사에서 이 데이터를 활용하는 방법",
+          "body": "외국인 쿼터 비율은 스냅샷 지표로, 매물이 팔리거나 새 매물이 추가될 때마다 변동됩니다. 오늘 100% 가용으로 표시된 건물도 디벨로퍼가 판매 캠페인을 진행하면 몇 주 안에 쿼터 제한 상태로 전환될 수 있습니다. 쿼터 여유가 구조적이라고 판단하기 전에, 관찰된 매물 수만이 아닌 건물 전체 세대 수를 대조 확인하시기 바랍니다.\n\nChatuchak의 [Cybiq Ratchada 32](/condo/cybiq-ratchada-32-bangkok-chatuchak)와 Din Daeng의 [Life Ratchada - Rama 9](/condo/life-ratchada-rama-9-bangkok)는 모두 Ratchada 교통 축의 수혜를 받습니다. 이번 주 데이터 피드에는 두 건물 모두 임대수익률이나 가격 정보가 나타나지 않았으며, 수익 추정을 하기 전에 호가와 임대 비교 시세를 별도로 확인하시기 바랍니다."
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "Cybiq Ratchada 32 — 외국인 쿼터 가용 매물",
+          "value": "관찰된 30개 중 30개"
+        },
+        {
+          "label": "Lumpini Park On 19 — 외국인 쿼터 재고",
+          "value": "관찰된 매물의 100%"
+        },
+        {
+          "label": "Reach Sukhumvit 107 — 외국인 쿼터 가용 매물",
+          "value": "관찰된 30개 중 30개"
+        },
+        {
+          "label": "SHUSH Ratchathewi — 외국인 쿼터 재고",
+          "value": "관찰된 매물의 100%"
+        },
+        {
+          "label": "Life Ratchada - Rama 9 — 외국인 쿼터 가용 매물",
+          "value": "관찰된 30개 중 30개"
+        }
+      ]
+    },
+    "th": {
+      "title": "ห้าคอนโดในกรุงเทพฯ ที่ทุกยูนิตที่ลงประกาศยังอยู่ในโควตาต่างชาติ",
+      "description": "ผลการคัดกรองโควตาต่างชาติประจำสัปดาห์นี้: อาคารในกรุงเทพฯ ห้าแห่งที่รายการประกาศขายที่สังเกตพบทั้งหมด 100% ยังอยู่ภายใต้เพดานกรรมสิทธิ์ต่างชาติ",
+      "lead": "ผู้ซื้อต่างชาติต้องเผชิญกับเพดานกรรมสิทธิ์ที่ 49% ต่ออาคารคอนโดในไทย — แต่เพดานดังกล่าวจะมีผลก็ต่อเมื่อโควตาถูกใช้ไปแล้วเท่านั้น อาคารในกรุงเทพฯ ทั้งห้าแห่งนี้ต่างแสดงให้เห็นว่ามีรายการประกาศในโควตาต่างชาติที่พร้อมใช้งาน 30 รายการจากทั้งหมด 30 รายการที่สังเกตพบ หมายความว่าอุปทานที่มองเห็นได้ทั้งหมดยังคงมีสิทธิ์โอนกรรมสิทธิ์ให้ต่างชาติในสัปดาห์นี้",
+      "sections": [
+        {
+          "heading": "ความพร้อมของโควตาต่างชาติ 100% หมายความว่าอะไร",
+          "body": "อาคารที่มีความพร้อมของโควตาต่างชาติอยู่ที่ 100% ไม่ได้หมายความว่าขายไม่ออกเสมอไป — อาจเป็นเพียงเพราะเป็นโครงการใหม่ที่สต็อกขายต่อของผู้พัฒนาครองตลาดประกาศ หรืออาจเป็นเพราะผู้ซื้อในประเทศเลือกซื้อในส่วนโควตาคนไทยเป็นหลัก ไม่ว่าจะกรณีใด ผลในทางปฏิบัติเหมือนกัน: ผู้ซื้อต่างชาติไม่ต้องรอคิว ไม่ต้องต่อรองราคาบวกเพิ่มเพราะโควตาหายาก และไม่มีความเสี่ยงในการโอนกรรมสิทธิ์ที่ระดับสินค้าคงคลังปัจจุบัน\n\nอาคารทั้งห้าแห่งในสัปดาห์นี้ตั้งอยู่ในกรุงเทพฯ กระจายอยู่ใน 5 เขตที่แตกต่างกัน ได้แก่ จตุจักร สวนหลวง บางนา ราชเทวี และดินแดง ความหลากหลายทางภูมิศาสตร์นี้มีนัยสำคัญ: บางนา ([Reach Sukhumvit 107](/condo/reach-sukhumvit-107-bangkok)) และสวนหลวง ([Lumpini Park On 19](/condo/lumpini-park-on-19-bangkok)) ตั้งอยู่นอกแนวราคาพรีเมียมใจกลางเมือง ขณะที่ [SHUSH Ratchathewi](/condo/shush-ratchathewi-bangkok) อยู่ติดกับจุดเชื่อมต่อพญาไท"
+        },
+        {
+          "heading": "วิธีใช้ข้อมูลนี้ในการตรวจสอบวิเคราะห์สถานะ",
+          "body": "เปอร์เซ็นต์โควตาต่างชาติเป็นตัวชี้วัดเพียงช่วงเวลาหนึ่ง — ตัวเลขนี้เปลี่ยนแปลงได้เมื่อมีการขายยูนิตหรือมีรายการประกาศใหม่เพิ่มเข้ามา อาคารที่อ่านค่าได้ว่าพร้อม 100% ในวันนี้ อาจกลายเป็นอาคารที่โควตาตึงตัวได้ภายในไม่กี่สัปดาห์หากผู้พัฒนาเปิดแคมเปญการขาย ควรตรวจสอบตัวเลขนี้เทียบกับจำนวนยูนิตทั้งหมดของอาคาร (ไม่ใช่แค่รายการประกาศที่สังเกตพบ) ก่อนสรุปว่ามีโควตาเหลือในเชิงโครงสร้าง\n\n[Cybiq Ratchada 32](/condo/cybiq-ratchada-32-bangkok-chatuchak) ในจตุจักร และ [Life Ratchada - Rama 9](/condo/life-ratchada-rama-9-bangkok) ในดินแดง ต่างได้ประโยชน์จากแนวรถไฟฟ้าในย่านรัชดา ทั้งสองแห่งยังไม่มีข้อมูลผลตอบแทนหรือราคาปรากฏในฟีดสัปดาห์นี้ — ควรยืนยันราคาที่เสนอขายและราคาเช่าเปรียบเทียบด้วยตนเองก่อนสรุปประมาณการรายได้"
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "Cybiq Ratchada 32 — รายการประกาศในโควตาต่างชาติที่พร้อมใช้งาน",
+          "value": "30 จาก 30 รายการที่สังเกตพบ"
+        },
+        {
+          "label": "Lumpini Park On 19 — สินค้าคงคลังในโควตาต่างชาติ",
+          "value": "100% ของรายการประกาศที่สังเกตพบ"
+        },
+        {
+          "label": "Reach Sukhumvit 107 — รายการประกาศในโควตาต่างชาติที่พร้อมใช้งาน",
+          "value": "30 จาก 30 รายการที่สังเกตพบ"
+        },
+        {
+          "label": "SHUSH Ratchathewi — สินค้าคงคลังในโควตาต่างชาติ",
+          "value": "100% ของรายการประกาศที่สังเกตพบ"
+        },
+        {
+          "label": "Life Ratchada - Rama 9 — รายการประกาศในโควตาต่างชาติที่พร้อมใช้งาน",
+          "value": "30 จาก 30 รายการที่สังเกตพบ"
+        }
+      ]
+    }
+  }
+}
