@@ -62,10 +62,10 @@ const STATIC_PATHS = [
 
 // /alerts lives outside the [lang] tree (see (other)/layout.tsx) — one URL,
 // no locale variants, so these entries must never carry hreflang alternates.
-const UNLOCALIZED_PATHS = [
-  { path: "/alerts", changefreq: "weekly", priority: 0.5 },
-  { path: "/alerts/subscribe", changefreq: "yearly", priority: 0.3 },
-];
+// 2026-12-08: emptied. /alerts and /alerts/subscribe stay on Vercel, whose
+// deployment is disabled (402), so the Workers answer 404 and Search Console
+// flagged them as sitemap 4xx. Put them back once /alerts is served again.
+const UNLOCALIZED_PATHS: { path: string; changefreq: string; priority: number }[] = [];
 
 export async function GET(): Promise<Response> {
   // Nothing downstream of here is published by the export; skip the

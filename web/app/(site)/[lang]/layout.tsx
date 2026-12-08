@@ -348,11 +348,8 @@ export default async function LangRootLayout({
                     {t.press.title}
                   </Link>
                 </li>
-                <li>
-                  <Link href="/alerts" className="hover:text-zinc-300">
-                    {t.footer.underpricedAlerts}
-                  </Link>
-                </li>
+                {/* /alerts link hidden 2026-12-08: it lives on the disabled
+                    Vercel deployment and answers 404. Restore with /alerts. */}
                 {/* /macro had no inbound link anywhere in the app — it was
                     reachable only from the sitemap, which meant Google could
                     index a page no reader could navigate to. /compare was in
