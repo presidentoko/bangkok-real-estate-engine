@@ -1,0 +1,152 @@
+{
+  "slug": "city-spotlight-chiang-mai-2026-12-13",
+  "title": "Chiang Mai Tops the Yield Table at 14.6%",
+  "description": "Five Chiang Mai condos measured this week show gross yields from 10.5% to 14.6% — all well above the 7.1% MRR benchmark.",
+  "published_at": "2026-12-13",
+  "topic": "city-spotlight",
+  "lead": "Chiang Mai is running 7.5 percentage points above the current Bank of Thailand MRR of 7.1% at the top end of this week's screen. Five buildings across San Sai, Saraphi, and Mueang recorded gross yields between 10.54% and 14.62%, with average sale prices staying well under ฿2.4M. The spread between the best yield and the mortgage rate benchmark is the widest we have logged in Chiang Mai this cycle.",
+  "sections": [
+    {
+      "heading": "The Yield Leaders: San Sai and Saraphi",
+      "body": "[The Private Condo](/condo/the-private-condo-chiang-mai) in San Sai leads at **14.62% gross yield** on an average sale price of ฿1.16M and monthly rent of ฿14,110 — a 7.52 pp spread over MRR. [103 Condominium Chiang Mai](/condo/103-condominium-chiang-mai-chiang-mai) in Saraphi follows at **12.79%**, with rents averaging ฿13,294 against a ฿1.25M entry price.\n\nBoth buildings sit outside the urban core, where land costs and asking prices remain structurally lower. Buyers willing to accept a non-central location are absorbing most of the yield premium the city offers."
+    },
+    {
+      "heading": "Mueang District: Lower Yields, More Liquidity Context",
+      "body": "Three Mueang buildings cluster between 10.54% and 11.66%. [Chiangmai View Place 2](/condo/chiangmai-view-place-2-chiang-mai) tops that group at **11.66%** on a ฿1.57M average price; [SR Complex](/condo/sr-complex-chiang-mai) and [Nakornping Condominium](/condo/nakornping-condominium-chiang-mai-mueang-chiang-mai) sit just above 10.5%, with Nakornping carrying the highest average price in the set at ฿2.39M.\n\nNakornping is the only building in this screen with a reported foreign-quota inventory figure: **68.8%** of observed quota listings remain available, which signals either low foreign-buyer demand or a recently refreshed supply batch — worth verifying before committing at that price point."
+    }
+  ],
+  "fact_bullets": [
+    {
+      "label": "The Private Condo – gross yield",
+      "value": "14.62%",
+      "condo_id": "2a89868f-ee32-4a6a-bf25-96e454693e53",
+      "metric": "gross_yield_pct",
+      "expected": 14.62,
+      "slug": "the-private-condo-chiang-mai"
+    },
+    {
+      "label": "The Private Condo – avg sale price",
+      "value": "฿1,158,312",
+      "condo_id": "2a89868f-ee32-4a6a-bf25-96e454693e53",
+      "metric": "avg_sale_price",
+      "expected": 1158312,
+      "slug": "the-private-condo-chiang-mai"
+    },
+    {
+      "label": "103 Condominium Chiang Mai – gross yield",
+      "value": "12.79%",
+      "condo_id": "f8e62e6c-db74-4d8c-9f7c-845645ba6fc3",
+      "metric": "gross_yield_pct",
+      "expected": 12.79,
+      "slug": "103-condominium-chiang-mai-chiang-mai"
+    },
+    {
+      "label": "Chiangmai View Place 2 – gross yield",
+      "value": "11.66%",
+      "condo_id": "6099b9ab-ce42-4e6f-9741-dc2b9c340841",
+      "metric": "gross_yield_pct",
+      "expected": 11.66,
+      "slug": "chiangmai-view-place-2-chiang-mai"
+    },
+    {
+      "label": "Nakornping Condominium – foreign quota inventory",
+      "value": "68.8%",
+      "condo_id": "1fbb8ad1-045d-473c-b346-647a2dc775c7",
+      "metric": "foreign_quota_inventory_pct",
+      "expected": 68.8,
+      "slug": "nakornping-condominium-chiang-mai-mueang-chiang-mai"
+    },
+    {
+      "label": "Nakornping Condominium – avg sale price",
+      "value": "฿2,390,000",
+      "condo_id": "1fbb8ad1-045d-473c-b346-647a2dc775c7",
+      "metric": "avg_sale_price",
+      "expected": 2390000,
+      "slug": "nakornping-condominium-chiang-mai-mueang-chiang-mai"
+    }
+  ],
+  "i18n": {
+    "ko": {
+      "title": "치앙마이, 임대수익률 14.6%로 수익률 순위 1위",
+      "description": "이번 주 측정한 치앙마이 콘도 5개 단지의 총 임대수익률은 10.5%~14.6%로, 기준금리 MRR 7.1%를 크게 웃돌았습니다.",
+      "lead": "치앙마이는 이번 주 스크리닝 상단 기준으로 현재 태국중앙은행 MRR 7.1%보다 7.5 퍼센트포인트 높은 수익률을 기록하고 있습니다. San Sai, Saraphi, Mueang에 걸쳐 5개 단지가 10.54%~14.62%의 총 임대수익률을 보였으며, 평균 매매가는 ฿2.4M을 크게 밑돌았습니다. 최고 수익률과 모기지 금리 기준선 간의 격차는 이번 사이클에서 치앙마이 최대치로 기록되었습니다.",
+      "sections": [
+        {
+          "heading": "수익률 선두: San Sai와 Saraphi",
+          "body": "San Sai에 위치한 [The Private Condo](/condo/the-private-condo-chiang-mai)가 평균 매매가 ฿1.16M, 월 임대료 ฿14,110을 기반으로 **총 임대수익률 14.62%**를 기록하며 선두를 차지했습니다 — MRR 대비 7.52 pp 초과입니다. Saraphi의 [103 Condominium Chiang Mai](/condo/103-condominium-chiang-mai-chiang-mai)는 ฿1.25M의 매입가 대비 평균 임대료 ฿13,294로 **12.79%**를 기록하며 그 뒤를 잇습니다.\n\n두 단지 모두 도심 외곽에 위치해 있어 토지 비용과 호가가 구조적으로 낮게 유지됩니다. 비중심 입지를 수용할 의향이 있는 매수자들이 도시가 제공하는 수익률 프리미엄의 대부분을 흡수하고 있습니다."
+        },
+        {
+          "heading": "Mueang 지구: 낮은 수익률, 더 넓은 유동성 맥락",
+          "body": "Mueang의 3개 단지는 10.54%~11.66% 사이에 집중되어 있습니다. [Chiangmai View Place 2](/condo/chiangmai-view-place-2-chiang-mai)가 평균 매매가 ฿1.57M 기준 **11.66%**로 해당 그룹 선두에 오르며, [SR Complex](/condo/sr-complex-chiang-mai)와 [Nakornping Condominium](/condo/nakornping-condominium-chiang-mai-mueang-chiang-mai)은 10.5% 초반대로, Nakornping이 이번 스크리닝에서 가장 높은 평균 매매가인 ฿2.39M을 기록했습니다.\n\nNakornping은 이번 스크리닝에서 외국인 쿼터 재고 수치가 보고된 유일한 단지입니다. 확인된 쿼터 매물 중 **68.8%**가 여전히 잔여 물량으로 남아 있으며, 이는 외국인 매수 수요가 낮거나 최근 공급 물량이 새로 보충된 것을 시사합니다 — 해당 가격대에서 계약을 결정하기 전에 반드시 확인할 필요가 있습니다."
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "The Private Condo – 총 임대수익률",
+          "value": "14.62%"
+        },
+        {
+          "label": "The Private Condo – 평균 매매가",
+          "value": "฿1,158,312"
+        },
+        {
+          "label": "103 Condominium Chiang Mai – 총 임대수익률",
+          "value": "12.79%"
+        },
+        {
+          "label": "Chiangmai View Place 2 – 총 임대수익률",
+          "value": "11.66%"
+        },
+        {
+          "label": "Nakornping Condominium – 외국인 쿼터 재고",
+          "value": "68.8%"
+        },
+        {
+          "label": "Nakornping Condominium – 평균 매매가",
+          "value": "฿2,390,000"
+        }
+      ]
+    },
+    "th": {
+      "title": "เชียงใหม่นำตารางผลตอบแทนที่ 14.6%",
+      "description": "คอนโดมิเนียม 5 แห่งในเชียงใหม่ที่สำรวจสัปดาห์นี้มีผลตอบแทนขั้นต้นระหว่าง 10.5% ถึง 14.6% — สูงกว่าเกณฑ์ MRR ที่ 7.1% อย่างชัดเจน",
+      "lead": "เชียงใหม่มีผลตอบแทนสูงกว่า MRR ปัจจุบันของธนาคารแห่งประเทศไทยที่ 7.1% ถึง 7.5 จุดเปอร์เซ็นต์ในระดับสูงสุดของการคัดกรองสัปดาห์นี้ อาคาร 5 แห่งในสันสาย สารภี และเมืองมีผลตอบแทนขั้นต้นระหว่าง 10.54% ถึง 14.62% โดยราคาขายเฉลี่ยอยู่ต่ำกว่า ฿2.4M อย่างมาก ส่วนต่างระหว่างผลตอบแทนสูงสุดกับเกณฑ์อัตราดอกเบี้ยสินเชื่อนั้นกว้างที่สุดที่เราเคยบันทึกในเชียงใหม่ในรอบนี้",
+      "sections": [
+        {
+          "heading": "ผู้นำด้านผลตอบแทน: สันสายและสารภี",
+          "body": "[The Private Condo](/condo/the-private-condo-chiang-mai) ในสันสายนำด้วย **ผลตอบแทนขั้นต้น 14.62%** จากราคาขายเฉลี่ย ฿1.16M และค่าเช่ารายเดือน ฿14,110 — ส่วนต่างเหนือ MRR อยู่ที่ 7.52 จุดเปอร์เซ็นต์ [103 Condominium Chiang Mai](/condo/103-condominium-chiang-mai-chiang-mai) ในสารภีตามมาที่ **12.79%** โดยค่าเช่าเฉลี่ย ฿13,294 เทียบกับราคาเข้าซื้อ ฿1.25M\n\nอาคารทั้งสองตั้งอยู่นอกใจกลางเมือง ซึ่งต้นทุนที่ดินและราคาเสนอขายยังคงต่ำกว่าในเชิงโครงสร้าง ผู้ซื้อที่ยอมรับทำเลนอกศูนย์กลางกำลังได้รับส่วนเพิ่มผลตอบแทนส่วนใหญ่ที่เมืองนี้มีให้"
+        },
+        {
+          "heading": "อำเภอเมือง: ผลตอบแทนต่ำกว่า บริบทสภาพคล่องมากกว่า",
+          "body": "อาคาร 3 แห่งในเมืองกระจุกตัวอยู่ระหว่าง 10.54% ถึง 11.66% [Chiangmai View Place 2](/condo/chiangmai-view-place-2-chiang-mai) นำในกลุ่มนั้นที่ **11.66%** จากราคาเฉลี่ย ฿1.57M ส่วน [SR Complex](/condo/sr-complex-chiang-mai) และ [Nakornping Condominium](/condo/nakornping-condominium-chiang-mai-mueang-chiang-mai) อยู่เหนือ 10.5% เล็กน้อย โดย Nakornping มีราคาขายเฉลี่ยสูงสุดในชุดนี้ที่ ฿2.39M\n\nNakornping เป็นอาคารเดียวในการคัดกรองนี้ที่มีตัวเลขสินค้าคงเหลือภายใต้โควตาต่างชาติที่รายงาน: **68.8%** ของรายการโควตาที่สังเกตพบยังคงว่างอยู่ ซึ่งบ่งชี้ว่าความต้องการของผู้ซื้อต่างชาติต่ำ หรืออาจเป็นล็อตอุปทานที่เพิ่งเติมใหม่ — ควรตรวจสอบให้ชัดเจนก่อนตัดสินใจซื้อที่ราคาดังกล่าว"
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "The Private Condo – ผลตอบแทนขั้นต้น",
+          "value": "14.62%"
+        },
+        {
+          "label": "The Private Condo – ราคาขายเฉลี่ย",
+          "value": "฿1,158,312"
+        },
+        {
+          "label": "103 Condominium Chiang Mai – ผลตอบแทนขั้นต้น",
+          "value": "12.79%"
+        },
+        {
+          "label": "Chiangmai View Place 2 – ผลตอบแทนขั้นต้น",
+          "value": "11.66%"
+        },
+        {
+          "label": "Nakornping Condominium – สินค้าคงเหลือโควตาต่างชาติ",
+          "value": "68.8%"
+        },
+        {
+          "label": "Nakornping Condominium – ราคาขายเฉลี่ย",
+          "value": "฿2,390,000"
+        }
+      ]
+    }
+  }
+}
