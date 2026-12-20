@@ -1,0 +1,152 @@
+{
+  "slug": "spread-yield-beats-mortgage-2026-12-20",
+  "title": "5 Thai Condos Yielding 7+ pp Over the Mortgage Rate",
+  "description": "With the Bank of Thailand MRR at 7.1%, these five condos post gross yields above 14%—spreads that cash-flow from day one.",
+  "published_at": "2026-12-20",
+  "topic": "spread",
+  "lead": "The Bank of Thailand minimum retail rate sits at 7.1%. Each condo below clears that hurdle by at least 7.14 percentage points on a gross-yield basis. That is not a rounding quirk—it means rental income alone covers mortgage interest with meaningful margin before vacancy or maintenance.",
+  "sections": [
+    {
+      "heading": "The Spread Leaders and What Drives Them",
+      "body": "Four of the five buildings price below ฿1.8 M, which compresses the denominator and inflates yield. [Anna Condominium Ladprao 130](/condo/anna-condominium-ladprao-130-bangkok) tops the list at a 14.95% gross yield—฿14,076/month rent on a ฿1.13 M average sale price—producing a 7.85 pp spread over MRR. [Jomtien Beach Condominium](/condo/jomtien-beach-condominium-chon-buri) in Pattaya follows at 14.68%, averaging ฿17,000/month on a ฿1.39 M ticket.\n\nThe outlier is [Hasu Haus](/condo/hasu-haus-bangkok-2) in Bangkok, where a ฿4.995 M average price still yields 14.41% because rents average ฿60,000/month—evidence that the spread is structural, not purely a low-price artefact."
+    },
+    {
+      "heading": "What the Numbers Do Not Tell You",
+      "body": "Gross yield ignores vacancy, juristic fees, and—for foreign buyers—foreign-quota availability, which is not measured in this dataset for these five buildings. The Ladprao and Rat Burana addresses serve local rental demand; Pattaya and San Sai skew toward seasonal occupancy. Run net-yield sensitivity at 80% occupancy before treating any figure here as a cash-flow guarantee.\n\n[The Private Condo](/condo/the-private-condo-chiang-mai) in Chiang Mai's San Sai district shows 14.62% gross on a ฿1.16 M price—the lowest-cost entry among the five. [Garden Court](/condo/garden-court-bangkok) in Rat Burana closes the list at 14.24%, with a ฿1.76 M average and ฿20,910/month rent."
+    }
+  ],
+  "fact_bullets": [
+    {
+      "label": "Anna Condominium Ladprao 130 — gross yield",
+      "value": "14.95%",
+      "condo_id": "636b42fe-566e-4e6d-82ad-30450837515d",
+      "metric": "gross_yield_pct",
+      "expected": 14.95,
+      "slug": "anna-condominium-ladprao-130-bangkok"
+    },
+    {
+      "label": "Anna Condominium Ladprao 130 — spread over MRR",
+      "value": "+7.85 pp",
+      "condo_id": "636b42fe-566e-4e6d-82ad-30450837515d",
+      "metric": "spread_pp",
+      "expected": 7.85,
+      "slug": "anna-condominium-ladprao-130-bangkok"
+    },
+    {
+      "label": "Jomtien Beach Condominium — avg monthly rent",
+      "value": "฿17,000",
+      "condo_id": "11466ed6-abe8-4c76-ad65-765a212eb186",
+      "metric": "avg_monthly_rent",
+      "expected": 17000,
+      "slug": "jomtien-beach-condominium-chon-buri"
+    },
+    {
+      "label": "Hasu Haus — avg sale price",
+      "value": "฿4,995,000",
+      "condo_id": "febe87ab-d12b-48c7-874b-f7050f801114",
+      "metric": "avg_sale_price",
+      "expected": 4995000,
+      "slug": "hasu-haus-bangkok-2"
+    },
+    {
+      "label": "The Private Condo — gross yield",
+      "value": "14.62%",
+      "condo_id": "2a89868f-ee32-4a6a-bf25-96e454693e53",
+      "metric": "gross_yield_pct",
+      "expected": 14.62,
+      "slug": "the-private-condo-chiang-mai"
+    },
+    {
+      "label": "Garden Court — avg monthly rent",
+      "value": "฿20,910",
+      "condo_id": "abd578b5-8aca-4c13-aa49-bb4e10d00287",
+      "metric": "avg_monthly_rent",
+      "expected": 20910,
+      "slug": "garden-court-bangkok"
+    }
+  ],
+  "i18n": {
+    "ko": {
+      "title": "MRR보다 7%p 이상 높은 임대수익률을 기록한 태국 콘도 5선",
+      "description": "태국중앙은행 MRR이 7.1%인 가운데, 이 다섯 콘도의 총임대수익률은 14%를 상회합니다—입주 첫날부터 양(+)의 현금흐름을 창출하는 스프레드입니다.",
+      "lead": "태국중앙은행 최저 소매금리(MRR)는 현재 7.1%입니다. 아래 소개하는 각 콘도는 총수익률 기준으로 이 기준선을 최소 7.14%p 이상 웃돕니다. 이는 단순한 반올림 차이가 아닙니다—공실이나 유지보수 비용을 고려하기 전에도, 임대 수입만으로 대출 이자를 충분한 여유를 두고 감당할 수 있다는 의미입니다.",
+      "sections": [
+        {
+          "heading": "스프레드 상위 콘도와 그 배경",
+          "body": "5개 중 4개 건물의 가격이 ฿1.8 M 미만으로, 분모를 압축해 수익률을 높이는 구조입니다. [Anna Condominium Ladprao 130](/condo/anna-condominium-ladprao-130-bangkok)이 총임대수익률 14.95%로 1위를 차지했습니다—평균 매매가 ฿1.13 M에 월 임대료 ฿14,076으로, MRR 대비 스프레드는 7.85%p입니다. 파타야의 [Jomtien Beach Condominium](/condo/jomtien-beach-condominium-chon-buri)이 14.68%로 뒤를 잇는데, 매매가 ฿1.39 M에 월 평균 임대료는 ฿17,000입니다.\n\n예외적인 사례는 방콕의 [Hasu Haus](/condo/hasu-haus-bangkok-2)로, 평균 매매가가 ฿4.995 M임에도 월 평균 임대료 ฿60,000 덕분에 수익률 14.41%를 기록합니다. 이는 해당 스프레드가 단순히 저가 매물 효과가 아닌 구조적 특성에서 비롯됨을 보여줍니다."
+        },
+        {
+          "heading": "수치가 말해주지 않는 것들",
+          "body": "총임대수익률은 공실률, 관리비, 그리고 외국인 매수자의 경우 외국인 쿼터 가용 여부를 반영하지 않습니다—이 5개 건물에 대한 외국인 쿼터 데이터는 본 데이터셋에 포함되어 있지 않습니다. Ladprao와 Rat Burana 소재 물건은 내국인 임대 수요를 주요 기반으로 하며, 파타야와 San Sai 물건은 계절적 입주 비중이 높습니다. 여기에 제시된 수치를 현금흐름 보장으로 받아들이기 전에 점유율 80% 기준으로 순수익률 민감도 분석을 반드시 실시하십시오.\n\n치앙마이 San Sai 지역의 [The Private Condo](/condo/the-private-condo-chiang-mai)는 ฿1.16 M의 매매가에 총수익률 14.62%를 기록하며, 5개 중 가장 낮은 진입 비용을 자랑합니다. Rat Burana의 [Garden Court](/condo/garden-court-bangkok)는 평균 매매가 ฿1.76 M, 월 임대료 ฿20,910으로 목록의 마지막을 장식하며 수익률 14.24%를 나타냅니다."
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "Anna Condominium Ladprao 130 — 총임대수익률",
+          "value": "14.95%"
+        },
+        {
+          "label": "Anna Condominium Ladprao 130 — MRR 대비 스프레드",
+          "value": "+7.85 pp"
+        },
+        {
+          "label": "Jomtien Beach Condominium — 월 평균 임대료",
+          "value": "฿17,000"
+        },
+        {
+          "label": "Hasu Haus — 평균 매매가",
+          "value": "฿4,995,000"
+        },
+        {
+          "label": "The Private Condo — 총임대수익률",
+          "value": "14.62%"
+        },
+        {
+          "label": "Garden Court — 월 평균 임대료",
+          "value": "฿20,910"
+        }
+      ]
+    },
+    "th": {
+      "title": "คอนโดไทย 5 แห่งที่ให้ผลตอบแทนสูงกว่าอัตราดอกเบี้ยเงินกู้กว่า 7 pp",
+      "description": "เมื่อ MRR ของธนาคารแห่งประเทศไทยอยู่ที่ 7.1% คอนโดทั้งห้าแห่งนี้มีอัตราผลตอบแทนขั้นต้นสูงกว่า 14% ซึ่งเป็นส่วนต่างที่สร้างกระแสเงินสดได้ตั้งแต่วันแรก",
+      "lead": "อัตราดอกเบี้ยเงินกู้ขั้นต่ำ (MRR) ของธนาคารแห่งประเทศไทยอยู่ที่ 7.1% คอนโดแต่ละแห่งด้านล่างนี้มีอัตราผลตอบแทนขั้นต้นสูงกว่าเกณฑ์ดังกล่าวอย่างน้อย 7.14 percentage points ซึ่งไม่ใช่เพียงความคลาดเคลื่อนจากการปัดเลข แต่หมายความว่ารายได้จากค่าเช่าเพียงอย่างเดียวสามารถครอบคลุมดอกเบี้ยเงินกู้ได้อย่างมีนัยสำคัญ ก่อนที่จะนำปัจจัยการว่างเช่าหรือค่าบำรุงรักษามาคำนวณ",
+      "sections": [
+        {
+          "heading": "อาคารที่มีส่วนต่างสูงสุดและปัจจัยที่ขับเคลื่อน",
+          "body": "ในจำนวนอาคารทั้งห้าแห่ง มีสี่แห่งที่มีราคาต่ำกว่า ฿1.8 M ซึ่งทำให้ตัวหารลดลงและส่งผลให้อัตราผลตอบแทนสูงขึ้น [Anna Condominium Ladprao 130](/condo/anna-condominium-ladprao-130-bangkok) ครองอันดับหนึ่งด้วยอัตราผลตอบแทนขั้นต้น 14.95% โดยมีค่าเช่าเฉลี่ย ฿14,076 ต่อเดือน บนราคาขายเฉลี่ย ฿1.13 M สร้างส่วนต่างเหนือ MRR ที่ 7.85 pp ส่วน [Jomtien Beach Condominium](/condo/jomtien-beach-condominium-chon-buri) ในพัทยาตามมาด้วยอัตราผลตอบแทน 14.68% โดยมีค่าเช่าเฉลี่ย ฿17,000 ต่อเดือน บนราคา ฿1.39 M\n\nกรณีที่แตกต่างออกไปคือ [Hasu Haus](/condo/hasu-haus-bangkok-2) ในกรุงเทพฯ ซึ่งราคาขายเฉลี่ยอยู่ที่ ฿4.995 M แต่ยังคงให้ผลตอบแทน 14.41% เนื่องจากค่าเช่าเฉลี่ยอยู่ที่ ฿60,000 ต่อเดือน ซึ่งเป็นหลักฐานว่าส่วนต่างดังกล่าวเป็นโครงสร้างเชิงระบบ ไม่ใช่เพียงผลจากราคาต่ำ"
+        },
+        {
+          "heading": "สิ่งที่ตัวเลขไม่ได้บอก",
+          "body": "อัตราผลตอบแทนขั้นต้นไม่ได้คำนึงถึงอัตราการว่างเช่า ค่าธรรมเนียมนิติบุคคล และสำหรับผู้ซื้อต่างชาติ ยังไม่รวมถึงความพร้อมใช้งานของโควตาต่างชาติ ซึ่งไม่มีการวัดในชุดข้อมูลนี้สำหรับอาคารทั้งห้าแห่ง อาคารในย่านลาดพร้าวและราษฎร์บูรณะรองรับความต้องการเช่าในประเทศ ขณะที่พัทยาและสันทรายมีแนวโน้มเป็นการเช่าตามฤดูกาล ควรคำนวณอัตราผลตอบแทนสุทธิโดยใช้อัตราการเช่า 80% ก่อนที่จะใช้ตัวเลขใดในที่นี้เป็นหลักประกันกระแสเงินสด\n\n[The Private Condo](/condo/the-private-condo-chiang-mai) ในอำเภอสันทราย จังหวัดเชียงใหม่ มีอัตราผลตอบแทนขั้นต้น 14.62% บนราคา ฿1.16 M ซึ่งเป็นราคาเข้าซื้อต่ำสุดในบรรดาอาคารทั้งห้าแห่ง ส่วน [Garden Court](/condo/garden-court-bangkok) ในราษฎร์บูรณะปิดท้ายรายการด้วยอัตราผลตอบแทน 14.24% โดยมีราคาขายเฉลี่ย ฿1.76 M และค่าเช่า ฿20,910 ต่อเดือน"
+        }
+      ],
+      "fact_bullets": [
+        {
+          "label": "Anna Condominium Ladprao 130 — อัตราผลตอบแทนขั้นต้น",
+          "value": "14.95%"
+        },
+        {
+          "label": "Anna Condominium Ladprao 130 — ส่วนต่างเหนือ MRR",
+          "value": "+7.85 pp"
+        },
+        {
+          "label": "Jomtien Beach Condominium — ค่าเช่าเฉลี่ยต่อเดือน",
+          "value": "฿17,000"
+        },
+        {
+          "label": "Hasu Haus — ราคาขายเฉลี่ย",
+          "value": "฿4,995,000"
+        },
+        {
+          "label": "The Private Condo — อัตราผลตอบแทนขั้นต้น",
+          "value": "14.62%"
+        },
+        {
+          "label": "Garden Court — ค่าเช่าเฉลี่ยต่อเดือน",
+          "value": "฿20,910"
+        }
+      ]
+    }
+  }
+}
